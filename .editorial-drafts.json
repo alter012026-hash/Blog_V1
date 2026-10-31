@@ -15,7 +15,7 @@
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSHpyVkNFTzMtZUZKN3QwWnRUeGhOWk14Ylp5ZzFxeUdaQ2NEbHA5aGNzdm9OZUMwdVMtcWxFaXc4STlERFNzaEp6S0ViakJOWGZQWk4zY21UTzlWMWVlZ2xLOHFTdXI0amItNllpTTdadzItdzV5M2tOSWpjTjRZc2g2bHdocmtCZUFJOTljQnI0emdHTHFLUTZJcENMeTkwc29FT0kwSFJWNTdSTzZZal9IVGtVbENMYkZpWDVR"
     ],
     "validationIssues": [],
-    "status": "NEEDS_REVIEW",
+    "status": "PUBLISHED",
     "generatedAt": "2026-10-31T16:04:11.957Z",
     "history": [
       {
@@ -25,8 +25,19 @@
       {
         "status": "NEEDS_REVIEW",
         "at": "2026-10-31T16:04:11.957Z"
+      },
+      {
+        "status": "APPROVED",
+        "at": "2026-10-31T22:10:31.877Z"
+      },
+      {
+        "status": "PUBLISHED",
+        "at": "2026-10-31T22:10:32.004Z"
       }
-    ]
+    ],
+    "coverImage": "",
+    "publishedAt": "2026-10-31T22:10:32.004Z",
+    "reviewedAt": "2026-10-31T22:10:31.877Z"
   },
   {
     "id": "2026-10-30-novos-editais-139-vagas-332-temporarios-o-que-mudou",
