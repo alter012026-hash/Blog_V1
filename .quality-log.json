@@ -2385,5 +2385,15 @@
     "similarTo": "concurso-para-o-que-mudou-nesta-semana-e-o-que-esperar-do-edital",
     "status": "NEEDS_REVIEW",
     "issues": []
+  },
+  {
+    "timestamp": "2026-11-01T17:05:31.828Z",
+    "topic": "Concurso FiiBrasil: o que mudou nesta semana e o que esperar do edital",
+    "category": "Informática para Concursos",
+    "status": "VALIDATION_FAILED",
+    "issues": [
+      "o texto foi cortado no final (limite de tamanho): escreva um artigo mais enxuto, com no máximo cerca de 1.600 palavras, e termine com uma conclusão completa"
+    ],
+    "error": "VALIDATION_FAILED: o texto foi cortado no final (limite de tamanho): escreva um artigo mais enxuto, com no máximo cerca de 1.600 palavras, e termine com uma conclusão completa"
   }
 ]
