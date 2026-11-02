@@ -15,7 +15,7 @@
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLTJhajZZa09pRkMwRUE1U05CMVU0YW5vSzU2ZEZpRHFWcGFBMzE4MTVNQnprMzZZZTlIY2d4UXNDaDZMSUxxbXVYNHhaUndPRmZXa01HczgxVW5USHFiVzhPcVFGREtqVHRVWFBNbVE0MURLTW1RdzFpQXd0MFFNRUZBcXhlRFdCRlBmVmp6RQ?oc=5"
     ],
     "validationIssues": [],
-    "status": "NEEDS_REVIEW",
+    "status": "PUBLISHED",
     "generatedAt": "2026-11-02T20:43:56.584Z",
     "history": [
       {
@@ -25,8 +25,19 @@
       {
         "status": "NEEDS_REVIEW",
         "at": "2026-11-02T20:43:56.584Z"
+      },
+      {
+        "status": "APPROVED",
+        "at": "2026-11-02T20:49:03.000Z"
+      },
+      {
+        "status": "PUBLISHED",
+        "at": "2026-11-02T20:49:03.165Z"
       }
-    ]
+    ],
+    "coverImage": "",
+    "publishedAt": "2026-11-02T20:49:03.165Z",
+    "reviewedAt": "2026-11-02T20:49:03.000Z"
   },
   {
     "id": "2026-10-31-concursos-recentes-no-gp1-vagas-em-alta-salarios-recordes-e-o-que-o-edital-pode-",
