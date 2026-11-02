@@ -2395,5 +2395,19 @@
       "o texto foi cortado no final (limite de tamanho): escreva um artigo mais enxuto, com no máximo cerca de 1.600 palavras, e termine com uma conclusão completa"
     ],
     "error": "VALIDATION_FAILED: o texto foi cortado no final (limite de tamanho): escreva um artigo mais enxuto, com no máximo cerca de 1.600 palavras, e termine com uma conclusão completa"
+  },
+  {
+    "timestamp": "2026-11-02T20:43:56.593Z",
+    "file": "2026-11-02-edital-da-camara-de-camocimce-2026-11-vagas-e-o-panorama-dos-novos-concursos-do-.md",
+    "slug": "edital-da-camara-de-camocimce-2026-11-vagas-e-o-panorama-dos-novos-concursos-do-",
+    "title": "Edital da Câmara de Camocim‑ce 2026: 11 Vagas e o Panorama dos Novos Concursos do Nordeste",
+    "category": "Direito Administrativo",
+    "provider": "Groq",
+    "wordCount": 1970,
+    "fillerCount": 0,
+    "similarity": 18,
+    "similarTo": "concurso-defensoria-pb-mudancas-recentes-e-o-que-esperar",
+    "status": "NEEDS_REVIEW",
+    "issues": []
   }
 ]
