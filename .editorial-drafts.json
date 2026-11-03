@@ -14,7 +14,7 @@
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNno1TkFJN19PbmdTa3J1Q2g4OFFfcEhDOWlZRjBEeUVPd014bG9DSWdMTk9wUkdUXzZXenJIN21EMmdSZjRMSGNBc0UxX1NIbExGOVJSQ2N3VEwzeDdoUVRtT1FMbDRHWENnOXhsOWdlQ2RWR3VMZTRNRzVtTmVwNUdBY3lPdnJqa1J5R1NVblllbzBoV2l3M25UeVdtVjhuaWpldVY0X2xFd010NVE?oc=5"
     ],
     "validationIssues": [],
-    "status": "NEEDS_REVIEW",
+    "status": "PUBLISHED",
     "generatedAt": "2026-11-03T18:20:10.035Z",
     "history": [
       {
@@ -24,8 +24,19 @@
       {
         "status": "NEEDS_REVIEW",
         "at": "2026-11-03T18:20:10.035Z"
+      },
+      {
+        "status": "APPROVED",
+        "at": "2026-11-03T21:49:05.605Z"
+      },
+      {
+        "status": "PUBLISHED",
+        "at": "2026-11-03T21:49:05.775Z"
       }
-    ]
+    ],
+    "coverImage": "",
+    "publishedAt": "2026-11-03T21:49:05.775Z",
+    "reviewedAt": "2026-11-03T21:49:05.605Z"
   },
   {
     "id": "2026-11-02-edital-da-camara-de-camocimce-2026-11-vagas-e-o-panorama-dos-novos-concursos-do-",
