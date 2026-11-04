@@ -14,7 +14,7 @@
       "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UWjN4NnRPdV8yWHVFVThvNWhIZjlKNFRSWG5tXy13bTlqX2d4WFRucGdVQy1HRkQ3TzJONDJxYXBkSHVjdmxoZTVhbmk2U3hueUpUamszd1BWNXdtVTJac1FKRjlyODctUnhLRGJkdTczSDlXWDJN?oc=5"
     ],
     "validationIssues": [],
-    "status": "NEEDS_REVIEW",
+    "status": "PUBLISHED",
     "generatedAt": "2026-11-04T18:33:17.052Z",
     "history": [
       {
@@ -24,8 +24,19 @@
       {
         "status": "NEEDS_REVIEW",
         "at": "2026-11-04T18:33:17.052Z"
+      },
+      {
+        "status": "APPROVED",
+        "at": "2026-11-04T21:53:18.453Z"
+      },
+      {
+        "status": "PUBLISHED",
+        "at": "2026-11-04T21:53:18.660Z"
       }
-    ]
+    ],
+    "coverImage": "",
+    "publishedAt": "2026-11-04T21:53:18.660Z",
+    "reviewedAt": "2026-11-04T21:53:18.453Z"
   },
   {
     "id": "2026-11-04-concurso-inss-2027-estrategias-vagas-e-banca-para-aprovacao",
