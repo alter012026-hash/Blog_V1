@@ -2437,5 +2437,19 @@
     "similarTo": "concurso-blog-o-que-mudou-esta-semana-e-o-que-esperar-dos-editais",
     "status": "NEEDS_REVIEW",
     "issues": []
+  },
+  {
+    "timestamp": "2026-11-04T18:33:17.060Z",
+    "file": "2026-11-04-onda-de-grandes-vagas-pppe-es-e-inss-em-foco.md",
+    "slug": "onda-de-grandes-vagas-pppe-es-e-inss-em-foco",
+    "title": "Onda de Grandes Vagas: Pp‑pe, Es e INSS em Foco",
+    "category": "Cronograma de Estudos",
+    "provider": "Groq",
+    "wordCount": 2111,
+    "fillerCount": 1,
+    "similarity": 17,
+    "similarTo": "concurso-blog-o-que-mudou-nesta-semana-e-o-que-esperar-do-edital",
+    "status": "NEEDS_REVIEW",
+    "issues": []
   }
 ]
