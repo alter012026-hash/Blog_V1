@@ -2451,5 +2451,19 @@
     "similarTo": "concurso-blog-o-que-mudou-nesta-semana-e-o-que-esperar-do-edital",
     "status": "NEEDS_REVIEW",
     "issues": []
+  },
+  {
+    "timestamp": "2026-11-05T00:42:19.985Z",
+    "file": "2026-11-04-como-estudar-para-o-concurso-do-inss-sem-abrir-mao-do-trabalho.md",
+    "slug": "como-estudar-para-o-concurso-do-inss-sem-abrir-mao-do-trabalho",
+    "title": "Como Estudar para o Concurso do INSS Sem Abrir Mão do Trabalho",
+    "category": "Editais",
+    "provider": "Groq",
+    "wordCount": 1791,
+    "fillerCount": 0,
+    "similarity": 21,
+    "similarTo": "concurso-inss-2027-estrategias-vagas-e-banca-para-aprovacao",
+    "status": "NEEDS_REVIEW",
+    "issues": []
   }
 ]
