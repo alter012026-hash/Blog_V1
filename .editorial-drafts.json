@@ -14,7 +14,7 @@
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNek8ydXB5MG1RTUl4ckN0NEpwT1JORVM2TW1ESV9LZkR4TnZFY3FDU0tlZWFsU3J6YnlISGpReUtJV0RyR0FITzFsenRNQnpMXy1CekVCOUFOUU1zejA0S0twRHZEVHlONDE2c05KTnBEMGNlQ1U2ZDZxWkpTamo1ZllVcE5EdVVwTTNPdEFWYjZMcWc4b2FleDVnR09PNE0yRkxFVHZER3ptanBPdC1sQlZuRFFXR25G?oc=5"
     ],
     "validationIssues": [],
-    "status": "NEEDS_REVIEW",
+    "status": "PUBLISHED",
     "generatedAt": "2026-11-05T18:35:23.552Z",
     "history": [
       {
@@ -24,8 +24,19 @@
       {
         "status": "NEEDS_REVIEW",
         "at": "2026-11-05T18:35:23.552Z"
+      },
+      {
+        "status": "APPROVED",
+        "at": "2026-11-05T22:21:16.096Z"
+      },
+      {
+        "status": "PUBLISHED",
+        "at": "2026-11-05T22:21:16.273Z"
       }
-    ]
+    ],
+    "coverImage": "",
+    "publishedAt": "2026-11-05T22:21:16.273Z",
+    "reviewedAt": "2026-11-05T22:21:16.096Z"
   },
   {
     "id": "2026-11-04-como-estudar-para-o-concurso-do-inss-sem-abrir-mao-do-trabalho",
