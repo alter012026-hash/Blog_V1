@@ -2479,5 +2479,13 @@
     "similarTo": "concurso-para-o-que-mudou-nesta-semana-e-o-que-esperar-do-edital",
     "status": "NEEDS_REVIEW",
     "issues": []
+  },
+  {
+    "timestamp": "2026-11-06T17:54:49.776Z",
+    "topic": "Concurso Penal: o que mudou nesta semana e o que esperar do edital",
+    "category": "Informática para Concursos",
+    "status": "erro",
+    "issues": [],
+    "error": "A geração não encontrou um título editorialmente claro. Revise o tema ou as manchetes de origem antes de publicar."
   }
 ]
