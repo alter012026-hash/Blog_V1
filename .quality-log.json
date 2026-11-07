@@ -2487,5 +2487,19 @@
     "status": "erro",
     "issues": [],
     "error": "A geração não encontrou um título editorialmente claro. Revise o tema ou as manchetes de origem antes de publicar."
+  },
+  {
+    "timestamp": "2026-11-07T16:49:53.783Z",
+    "file": "2026-11-07-editais-2026-197-mil-vagas-e-salarios-de-ate-r195-mil.md",
+    "slug": "editais-2026-197-mil-vagas-e-salarios-de-ate-r195-mil",
+    "title": "Editais 2026: +197 Mil Vagas e Salários de Até R$19,5 Mil",
+    "category": "Questões Comentadas",
+    "provider": "Groq",
+    "wordCount": 1780,
+    "fillerCount": 0,
+    "similarity": 22,
+    "similarTo": "concurso-blog-o-que-mudou-nesta-semana-e-o-que-esperar-do-edital",
+    "status": "NEEDS_REVIEW",
+    "issues": []
   }
 ]
