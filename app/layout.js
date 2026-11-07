@@ -5,8 +5,8 @@ import "./styles/article.css";
 import "./styles/pages.css";
 import "./styles/transitions.css";
 import { Bricolage_Grotesque, Literata } from "next/font/google";
+import Script from "next/script";
 import { Analytics } from "@vercel/analytics/react";
-import AdSenseScript from "../components/AdSenseScript";
 import AnalyticsEvents from "../components/AnalyticsEvents";
 import ConsentBanner from "../components/ConsentBanner";
 import PageViewTracker from "../components/PageViewTracker";
@@ -93,15 +93,19 @@ export default function RootLayout({ children }) {
         {config.seo.googleSiteVerification && (
           <meta name="google-site-verification" content={config.seo.googleSiteVerification} />
         )}
+        {isVercelProduction &&
+          config.adsense.enabled &&
+          config.adsense.publisherId !== "ca-pub-XXXXXXXXXXXXXXXX" && (
+            <Script
+              id="google-adsense-script"
+              async
+              crossOrigin="anonymous"
+              src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${config.adsense.publisherId}`}
+              strategy="beforeInteractive"
+            />
+          )}
       </head>
       <body>
-        <AdSenseScript
-          enabled={
-            isVercelProduction &&
-            config.adsense.enabled &&
-            config.adsense.publisherId !== "ca-pub-XXXXXXXXXXXXXXXX"
-          }
-        />
         <RouteProgress />
         <ViewTransitions />
         <Header posts={searchIndex} />
