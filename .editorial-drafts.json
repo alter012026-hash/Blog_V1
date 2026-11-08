@@ -16,7 +16,7 @@
       "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11MXJPMkhJWGVLUDFuLUM2WUNmU0hfSGtJQWhQTFFPNzFScUxyeDR5YW1Udk1TSjRkbUE2bmZnT2tXbXl2dWhrMHBVQnBJYWZ3SnJZRWlNWnB2ZEhQYWx0VE5xMElOMHc?oc=5"
     ],
     "validationIssues": [],
-    "status": "NEEDS_REVIEW",
+    "status": "REJECTED",
     "generatedAt": "2026-11-07T16:49:53.772Z",
     "history": [
       {
@@ -26,8 +26,14 @@
       {
         "status": "NEEDS_REVIEW",
         "at": "2026-11-07T16:49:53.772Z"
+      },
+      {
+        "status": "REJECTED",
+        "at": "2026-11-08T04:56:36.785Z",
+        "reason": "Notícias antiga"
       }
-    ]
+    ],
+    "rejectionReason": "Notícias antiga"
   },
   {
     "id": "2026-11-05-concurso-ima-ate-r-12-mil-vagas-em-bh-e-goias-guia-completo",
