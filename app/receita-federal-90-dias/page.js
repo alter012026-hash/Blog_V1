@@ -111,6 +111,7 @@ export default function ReceitaFederal90Dias() {
                 borderRadius: 14,
                 padding: "22px 20px",
                 background: "#f7fafc",
+                color: "#12212e",
               }}
             >
               <div style={{ fontSize: 30, marginBottom: 10 }}>{item.icon}</div>
@@ -127,6 +128,8 @@ export default function ReceitaFederal90Dias() {
             borderRadius: 14,
             padding: "22px 20px",
             lineHeight: 1.65,
+            background: "#ffffff",
+            color: "#12212e",
           }}
         >
           <h3 style={{ margin: "0 0 8px", fontSize: 18 }}>🎮 Treine no simulado gratuito</h3>
@@ -145,6 +148,7 @@ export default function ReceitaFederal90Dias() {
           borderBottom: "1px solid #d7e8dc",
           padding: "40px 20px",
           textAlign: "center",
+          color: "#12212e",
         }}
       >
         <div style={{ maxWidth: 720, margin: "0 auto" }}>
