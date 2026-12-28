@@ -1,5 +1,6 @@
 import Link from "next/link";
 import SimuladoCta from "../../components/SimuladoCta";
+import ProdutoCta from "../../components/ProdutoCta";
 import config from "../../site.config";
 
 const DRIVE_URL =
@@ -153,6 +154,7 @@ export default function MateriaisPage() {
         {/* PRATIQUE: depois de estudar com o material, testar com questões */}
         <section className="section section--light reveal">
           <div className="container">
+            <ProdutoCta />
             <SimuladoCta
               cta={{
                 href: "/simulado",
