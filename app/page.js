@@ -5,6 +5,7 @@ import CategoryCards from "../components/CategoryCards";
 import QuickStart from "../components/QuickStart";
 import HeroSheet from "../components/HeroSheet";
 import NewsletterInline from "../components/NewsletterInline";
+import ProdutoCta from "../components/ProdutoCta";
 import BrazilStateMap from "../components/BrazilStateMap";
 import AdSense from "../components/AdSense";
 import AdSliverGuard from "../components/AdSliverGuard";
@@ -208,6 +209,7 @@ export default function HomePage() {
           <NewsletterInline variant="home" />
         </div>
       </section>
+      <ProdutoCta />
     </main>
   );
 }
