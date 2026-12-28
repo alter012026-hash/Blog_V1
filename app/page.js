@@ -57,17 +57,21 @@ export default function HomePage() {
         <HeroSheet />
         <div className="container hero-grid">
           <div className="hero-copy">
-            <h1>Guia direto para passar em concurso público</h1>
+            <p className="hero-eyebrow" style={{ fontWeight: 700, letterSpacing: 1.5, fontSize: 13, textTransform: "uppercase", margin: "0 0 10px" }}>
+              Receita Federal · inscrições até 04/02 · prova em 21/03
+            </p>
+            <h1>Sua aprovação começa com o plano certo — não com mais teoria</h1>
             <p className="hero-desc">
-              Editais que mudaram, cronogramas prontos, materiais gratuitos e simulado.
-              Tudo em português claro, para ler no celular entre um estudo e outro.
+              Cronograma pronto, questões comentadas no estilo da banca e simulado
+              gratuito para treinar todo dia. Direto ao ponto, em português claro,
+              para quem estuda sozinho e tem pouco tempo.
             </p>
             <div className="hero-actions">
-              <Link href="/blog?categoria=Editais" className="btn btn--hl">Ver editais da semana</Link>
+              <Link href="/receita-federal-90-dias" className="btn btn--hl">Quero o plano de 90 dias</Link>
               <Link href="/simulado" className="btn btn--ghost">Fazer um simulado</Link>
             </div>
             <p className="hero-facts">
-              {allPosts.length} artigos em {categoryStats.length} temas, atualizados com frequência.
+              {allPosts.length} artigos em {categoryStats.length} temas · simulado gratuito · materiais para baixar
             </p>
           </div>
           <QuickStart />
