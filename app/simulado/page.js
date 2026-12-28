@@ -412,7 +412,7 @@ export default function SimuladoPage() {
       )}
 
       {screen === "result" && result && (
-        <Result {...{ result, tab, setTab, tutor, mail, setMail, sendResult, share, ringOn, toast, profile, today,
+        <Result {...{ result, tab, setTab, tutor, mail, setMail, sendResult, share, ringOn, toast, profile, today, pedirCorrecaoIA: () => fetchTutor(result),
           replay, startReview, goHome: () => setScreen("home"), streakCount: profile.streak.count }} />
       )}
     </main>
@@ -729,7 +729,7 @@ function Quiz({ run, timeLeft, toast, confirm, setConfirm, handleSelect, toggleF
 // ═════════════════════════════════════════════════════════════════════════════
 // RESULTADO
 // ═════════════════════════════════════════════════════════════════════════════
-function Result({ result: r, tab, setTab, tutor, mail, setMail, sendResult, share, ringOn, toast, replay, startReview, goHome, streakCount }) {
+function Result({ result: r, tab, setTab, tutor, mail, setMail, sendResult, share, ringOn, toast, replay, startReview, goHome, streakCount, pedirCorrecaoIA }) {
   const C = 2 * Math.PI * 72;
   const tier = r.pct >= 85 ? ["Resultado de aprovação", "var(--success)"] : r.pct >= 70 ? ["Muito bom, falta pouco", "var(--hl)"] : r.pct >= 50 ? ["Você está no caminho", "var(--hl)"] : ["Base em construção", "var(--accent-light)"];
   const lista = r.list.map((a, i) => ({ ...a, i }));
@@ -800,9 +800,19 @@ function Result({ result: r, tab, setTab, tutor, mail, setMail, sendResult, shar
           {tutor.loading && <p className="sm-muted">Analisando seu desempenho…</p>}
           {!tutor.loading && tutor.text && <p>{tutor.text}</p>}
           {!tutor.loading && !tutor.text && (
-            <p className="sm-muted">
-              {erroCount === 0 ? "Gabaritou! Aumente o desafio com um simulado completo no modo prova." : `Comece pelos assuntos acima e depois refaça as questões erradas em “Revisar meus erros”. Errar e corrigir é o que mais rende na reta final.`}
-            </p>
+            <>
+              <p className="sm-muted">
+                {erroCount === 0 ? "Gabaritou! Aumente o desafio com um simulado completo no modo prova." : `Comece pelos assuntos acima e depois refaça as questões erradas em “Revisar meus erros”. Errar e corrigir é o que mais rende na reta final.`}
+              </p>
+              <button type="button" className="sm-btn" style={{ marginTop: 12 }} onClick={pedirCorrecaoIA}>
+                🤖 Enviar para correção da IA
+              </button>
+            </>
+          )}
+          {!tutor.loading && tutor.text && (
+            <button type="button" className="sm-btn ghost" style={{ marginTop: 12 }} onClick={pedirCorrecaoIA}>
+              🤖 Pedir nova correção da IA
+            </button>
           )}
         </section>
       )}
