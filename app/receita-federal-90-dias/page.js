@@ -29,6 +29,12 @@ const itens = [
       "Fichas rápidas do que mais cai em cada disciplina, para revisar nas últimas 2 semanas sem matéria nova.",
   },
   {
+    icon: "🖨️",
+    titulo: "Calendário imprimível de 90 dias",
+    texto:
+      "12 semanas datadas até a prova para imprimir e colar na parede: escreva a matéria do dia, marque o que cumpriu e monte seu cronograma semanal. Inclui controle de simulados.",
+  },
+  {
     icon: "✅",
     titulo: "Checklist de inscrição e prova",
     texto:
